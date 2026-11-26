@@ -1,0 +1,11 @@
+# Lista blanca: solo se sube lo necesario para la Quest
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/install_quest.sh
+!/preparar_quest.ps1
+!/vimconfig/
+!/lazyconfig/
+# Guia de Ubuntu con datos privados: no se publica
+/lazyconfig/README.md
